@@ -1,0 +1,21 @@
+# bytetrack tuned with TPE on dancetrack val (study "dancetrack_bytetrack_tpe", trial #51, HOTA 53.64).
+defaults:
+  - global_config
+  - dataset: dancetrack.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_dancetrack.yaml
+  - algorithm: bytetrack_tpe.yaml
+  - postprocess: dancetrack.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'dancetrack-bytetrack-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

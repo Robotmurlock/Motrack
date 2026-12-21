@@ -1,0 +1,18 @@
+# movesort tuned with MFGCS on dancetrack val (study "dancetrack_movesort_mfgcs_g5r3_n6_s6", trial #6, HOTA 54.75).
+name: sort
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.05
+  initialization_threshold: 0
+  detection_threshold: 0.75
+  new_tracklet_detection_threshold: 0.7
+  matcher:
+    name: move
+    params:
+      distance_name: l1
+      match_threshold: 0.2
+      motion_lambda: 3.872983346207417
+      fuse_score: false
+  remember_threshold: 30

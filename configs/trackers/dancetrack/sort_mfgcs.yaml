@@ -1,0 +1,21 @@
+# sort tuned with MFGCS on dancetrack val (study "dancetrack_sort_mfgcs_new_g5r3_n6_s6", trial #9, HOTA 53.69).
+defaults:
+  - global_config
+  - dataset: dancetrack.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_dancetrack.yaml
+  - algorithm: sort_mfgcs.yaml
+  - postprocess: dancetrack.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'dancetrack-sort-mfgcs-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

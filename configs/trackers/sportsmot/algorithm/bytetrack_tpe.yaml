@@ -1,0 +1,27 @@
+# bytetrack tuned with TPE on sportsmot val (study "sportsmot_bytetrack_tpe", trial #16, HOTA 78.85).
+name: byte
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.015753692030583955
+  initialization_threshold: 0
+  new_tracklet_detection_threshold: 0.3817527341114132
+  remember_threshold: 6
+  detection_threshold: 0.34434407034955616
+  duplicate_iou_threshold: 0.9770367421536537
+  high_matcher:
+    name: iou
+    params:
+      match_threshold: 0.10009116272202259
+      fuse_score: true
+  low_matcher:
+    name: iou
+    params:
+      match_threshold: 0.6266339256630165
+      fuse_score: true
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.1042826389066731
+      fuse_score: false

@@ -1,0 +1,21 @@
+# sparsetrack tuned with TPE on dancetrack val (study "dancetrack_sparsetrack_tpe", trial #88, HOTA 57.34).
+defaults:
+  - global_config
+  - dataset: dancetrack.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_dancetrack.yaml
+  - algorithm: sparsetrack_tpe.yaml
+  - postprocess: dancetrack.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'dancetrack-sparsetrack-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

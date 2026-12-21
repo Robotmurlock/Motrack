@@ -1,0 +1,27 @@
+# bytetrack tuned with TPE on dancetrack val (study "dancetrack_bytetrack_tpe", trial #51, HOTA 53.64).
+name: byte
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.07928694200221037
+  initialization_threshold: 3
+  new_tracklet_detection_threshold: 0.6971582074569762
+  remember_threshold: 21
+  detection_threshold: 0.5254038910639226
+  duplicate_iou_threshold: 0.9995787862932544
+  high_matcher:
+    name: iou
+    params:
+      match_threshold: 0.19866865527536376
+      fuse_score: false
+  low_matcher:
+    name: iou
+    params:
+      match_threshold: 0.31304414369085193
+      fuse_score: true
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.4264094921568681
+      fuse_score: true

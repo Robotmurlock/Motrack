@@ -1,0 +1,29 @@
+# sparsetrack tuned with TPE on dancetrack val (study "dancetrack_sparsetrack_tpe", trial #88, HOTA 57.34).
+name: sparse
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.2386944106308515
+  initialization_threshold: 0
+  remember_threshold: 24
+  new_tracklet_detection_threshold: 0.893681411231875
+  detection_threshold: 0.6439267956463628
+  duplicate_iou_threshold: 0.8566707119442134
+  high_matcher:
+    name: dcm
+    params:
+      levels: 16
+      match_threshold: 0.28041770263733473
+      fuse_score: false
+  low_matcher:
+    name: dcm
+    params:
+      levels: 20
+      match_threshold: 0.6909487310427934
+      fuse_score: false
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.41217648066742
+      fuse_score: true

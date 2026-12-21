@@ -1,0 +1,21 @@
+# bytetrack tuned with MFGCS on sportsmot val (study "sportsmot_bytetrack_mfgcs_g5r3_n6_s6", trial #20, HOTA 78.85).
+defaults:
+  - global_config
+  - dataset: sportsmot.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_sportsmot.yaml
+  - algorithm: bytetrack_mfgcs.yaml
+  - postprocess: sportsmot.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'sportsmot-bytetrack-mfgcs-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

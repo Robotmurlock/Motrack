@@ -1,0 +1,16 @@
+# sort tuned with TPE on sportsmot val (study "sportsmot_sort_tpe", trial #96, HOTA 79.14).
+name: sort
+params:
+  detection_threshold: 0.18600383391867797
+  new_tracklet_detection_threshold: 0.8146635350764115
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.014398936768114996
+  matcher:
+    name: iou
+    params:
+      match_threshold: 0.12877603158796835
+      fuse_score: true
+  initialization_threshold: 1
+  remember_threshold: 43

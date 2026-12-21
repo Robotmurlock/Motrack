@@ -1,0 +1,29 @@
+# sparsetrack tuned with MFGCS on sportsmot val (study "sportsmot_sparsetrack_mfgcs_g5r3_n6_s6", trial #17, HOTA 78.20).
+name: sparse
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.05
+  initialization_threshold: 3
+  remember_threshold: 10
+  new_tracklet_detection_threshold: 0.7
+  detection_threshold: 0.39999999999999997
+  duplicate_iou_threshold: 1.0
+  high_matcher:
+    name: dcm
+    params:
+      levels: 12
+      match_threshold: 0.10625000000000001
+      fuse_score: false
+  low_matcher:
+    name: dcm
+    params:
+      levels: 12
+      match_threshold: 0.7
+      fuse_score: false
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.10625000000000001
+      fuse_score: false

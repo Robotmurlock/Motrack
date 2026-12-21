@@ -1,0 +1,27 @@
+# bytetrack tuned with MFGCS on sportsmot val (study "sportsmot_bytetrack_mfgcs_g5r3_n6_s6", trial #20, HOTA 78.85).
+name: byte
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.022500000000000003
+  initialization_threshold: 3
+  new_tracklet_detection_threshold: 0.6812499999999999
+  remember_threshold: 30
+  detection_threshold: 0.5499999999999999
+  duplicate_iou_threshold: 1.0
+  high_matcher:
+    name: iou
+    params:
+      match_threshold: 0.1
+      fuse_score: false
+  low_matcher:
+    name: iou
+    params:
+      match_threshold: 0.44999999999999996
+      fuse_score: false
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.1
+      fuse_score: false

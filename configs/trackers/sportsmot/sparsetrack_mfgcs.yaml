@@ -1,0 +1,21 @@
+# sparsetrack tuned with MFGCS on sportsmot val (study "sportsmot_sparsetrack_mfgcs_g5r3_n6_s6", trial #17, HOTA 78.20).
+defaults:
+  - global_config
+  - dataset: sportsmot.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_sportsmot.yaml
+  - algorithm: sparsetrack_mfgcs.yaml
+  - postprocess: sportsmot.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'sportsmot-sparsetrack-mfgcs-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'
