@@ -1,0 +1,21 @@
+# movesort tuned with TPE on sportsmot val (study "sportsmot_movesort_tpe", trial #79, HOTA 79.67).
+defaults:
+  - global_config
+  - dataset: sportsmot.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_sportsmot.yaml
+  - algorithm: movesort_tpe.yaml
+  - postprocess: sportsmot.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'sportsmot-movesort-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

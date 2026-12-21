@@ -1,0 +1,16 @@
+# sort tuned with MFGCS on sportsmot val (study "sportsmot_sort_mfgcs_g5r3_n6_s6", trial #5, HOTA 78.36).
+name: sort
+params:
+  detection_threshold: 0.6
+  new_tracklet_detection_threshold: 0.65625
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.025
+  matcher:
+    name: iou
+    params:
+      match_threshold: 0.1
+      fuse_score: false
+  initialization_threshold: 3
+  remember_threshold: 30

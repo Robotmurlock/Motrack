@@ -1,0 +1,21 @@
+# sparsetrack tuned with TPE on sportsmot val (study "sportsmot_sparsetrack_tpe", trial #74, HOTA 78.35).
+defaults:
+  - global_config
+  - dataset: sportsmot.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_sportsmot.yaml
+  - algorithm: sparsetrack_tpe.yaml
+  - postprocess: sportsmot.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'sportsmot-sparsetrack-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

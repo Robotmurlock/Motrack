@@ -1,0 +1,21 @@
+# sort tuned with TPE on dancetrack val (study "dancetrack_sort_tpe", trial #53, HOTA 53.27).
+defaults:
+  - global_config
+  - dataset: dancetrack.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_dancetrack.yaml
+  - algorithm: sort_tpe.yaml
+  - postprocess: dancetrack.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'dancetrack-sort-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

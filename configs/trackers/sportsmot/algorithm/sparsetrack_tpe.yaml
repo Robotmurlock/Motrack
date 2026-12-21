@@ -1,0 +1,29 @@
+# sparsetrack tuned with TPE on sportsmot val (study "sportsmot_sparsetrack_tpe", trial #74, HOTA 78.35).
+name: sparse
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.010039627859837641
+  initialization_threshold: 0
+  remember_threshold: 14
+  new_tracklet_detection_threshold: 0.7393175897474525
+  detection_threshold: 0.7307832383952366
+  duplicate_iou_threshold: 0.9987468395306652
+  high_matcher:
+    name: dcm
+    params:
+      levels: 17
+      match_threshold: 0.12348336295837792
+      fuse_score: false
+  low_matcher:
+    name: dcm
+    params:
+      levels: 7
+      match_threshold: 0.4730335221334152
+      fuse_score: false
+  new_matcher:
+    name: iou
+    params:
+      match_threshold: 0.23710288485619488
+      fuse_score: true

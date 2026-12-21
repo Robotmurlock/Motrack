@@ -1,0 +1,18 @@
+# movesort tuned with TPE on sportsmot val (study "sportsmot_movesort_tpe", trial #79, HOTA 79.67).
+name: sort
+params:
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.01707731096675046
+  initialization_threshold: 3
+  detection_threshold: 0.733662915663411
+  new_tracklet_detection_threshold: 0.7693424100176495
+  matcher:
+    name: move
+    params:
+      distance_name: l1
+      match_threshold: 0.14500249760021944
+      motion_lambda: 5.68466249463368
+      fuse_score: false
+  remember_threshold: 49

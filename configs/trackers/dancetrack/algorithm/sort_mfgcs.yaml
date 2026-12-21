@@ -1,0 +1,16 @@
+# sort tuned with MFGCS on dancetrack val (study "dancetrack_sort_mfgcs_new_g5r3_n6_s6", trial #9, HOTA 53.69).
+name: sort
+params:
+  detection_threshold: 0.2
+  new_tracklet_detection_threshold: 0.9
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.05
+  matcher:
+    name: iou
+    params:
+      match_threshold: 0.32499999999999996
+      fuse_score: false
+  initialization_threshold: 3
+  remember_threshold: 28

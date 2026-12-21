@@ -1,0 +1,21 @@
+# bytetrack tuned with TPE on sportsmot val (study "sportsmot_bytetrack_tpe", trial #16, HOTA 78.85).
+defaults:
+  - global_config
+  - dataset: sportsmot.yaml
+  - inference: val.yaml
+  - eval: default.yaml
+  - object_detection: mmdet_yolox_low_conf_sportsmot.yaml
+  - algorithm: bytetrack_tpe.yaml
+  - postprocess: sportsmot.yaml
+  - path: default.yaml
+  - _self_
+
+
+experiment: 'sportsmot-bytetrack-tpe-tuned'
+
+# Same postprocessing and evaluated output as the optimization run (optimization/optimize_base.yaml).
+inference:
+  postprocess: true
+
+eval:
+  eval_output: 'offline'

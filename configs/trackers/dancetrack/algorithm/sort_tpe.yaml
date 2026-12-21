@@ -1,0 +1,16 @@
+# sort tuned with TPE on dancetrack val (study "dancetrack_sort_tpe", trial #53, HOTA 53.27).
+name: sort
+params:
+  detection_threshold: 0.5497797377890709
+  new_tracklet_detection_threshold: 0.8416724621201497
+  filter:
+    name: bot-sort
+    params:
+      override_std_weight_position: 0.025656888690342605
+  matcher:
+    name: iou
+    params:
+      match_threshold: 0.2253852962704216
+      fuse_score: false
+  initialization_threshold: 3
+  remember_threshold: 25
